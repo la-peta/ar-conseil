@@ -792,3 +792,21 @@ body{overflow-x:clip}
   .in-icon{width:40px;height:40px;padding:6px}
   .slide small,.sample{font-size:11.5px}
 }
+/* "Les meilleures transactions" : paler, more contrasted photo; deeper bronze for legibility */
+.signature{background:#F3F0EA}
+.signature .bg{opacity:.3;mix-blend-mode:normal}
+.signature .bg img{filter:grayscale(1) contrast(1.7) brightness(1.32)}
+.signature .bg::after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 62% 78% at 50% 50%,rgba(243,240,234,.96) 0,rgba(243,240,234,.8) 55%,rgba(243,240,234,0) 100%)}
+.signature .em,.signature .valeurs .mot{color:#8A6646}
+.signature .valeurs li+li::before{background:#8A6646}
+/* Mobile home: the painting is shown first, the text sits below it */
+@media (max-width:900px){
+  .hero .ph{inset:92px 0 auto 0;height:clamp(380px,112vw,640px)}
+  .hero .ph img{object-position:70% 0}
+  .hero .veil{background:linear-gradient(180deg,#fff 0,#fff 88px,rgba(255,255,255,0) 132px,rgba(255,255,255,0) calc(clamp(380px,112vw,640px) - 205px),rgba(255,255,255,.93) calc(clamp(380px,112vw,640px) - 95px),#fff calc(clamp(380px,112vw,640px) + 90px),#fff 100%)}
+  .hero{background:#fff}
+  .hero .txt{padding-top:calc(clamp(380px,112vw,640px) - 68px);padding-bottom:56px}
+  .hero p{margin-top:22px}
+  .scroll-cue{display:none}
+  .signature .bg::after{background:rgba(243,240,234,.72)}
+}
