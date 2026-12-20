@@ -766,3 +766,14 @@ dd{margin:0}
   linear-gradient(90deg,rgba(255,255,255,.95) 0,rgba(255,255,255,.9) 33%,rgba(255,255,255,.1) 45%,rgba(255,255,255,0) 100%),
   linear-gradient(180deg,#fff 0,#fff var(--sh),rgba(255,255,255,0) calc(var(--sh) + 70px))}}
 @media (max-width:900px){.contact-hero .veil{background:linear-gradient(180deg,rgba(255,255,255,.86) 0,rgba(255,255,255,.92) 300px,#fff 420px)}}
+/* Floating WhatsApp button */
+.wa{position:fixed;right:clamp(14px,2vw,26px);bottom:clamp(14px,2vw,26px);z-index:60;display:flex;align-items:center;height:52px;min-width:52px;border-radius:26px;background:#1FA855;color:#fff;text-decoration:none;box-shadow:0 14px 30px -12px rgba(10,22,30,.55);overflow:hidden;transition:transform .4s var(--ease),box-shadow .4s,background .3s}
+.wa svg{width:30px;height:30px;flex:none;margin:0 11px}
+.wa span{max-width:0;opacity:0;white-space:nowrap;font-family:var(--sans);font-weight:500;font-size:13px;letter-spacing:.06em;transition:max-width .5s var(--ease),opacity .3s,padding .5s var(--ease)}
+.wa:hover,.wa:focus-visible{transform:translateY(-3px);background:#178a45;box-shadow:0 20px 34px -12px rgba(10,22,30,.6)}
+.wa:hover span,.wa:focus-visible span{max-width:120px;opacity:1;padding-right:18px}
+.js .wa{opacity:0;transform:translateY(16px)}
+.js.ready .wa{opacity:1;transform:none;transition:opacity .8s var(--ease) .9s,transform .9s var(--ease) .9s,background .3s,box-shadow .4s}
+.js.ready .wa:hover,.js.ready .wa:focus-visible{transform:translateY(-3px);transition-delay:0s}
+@media (max-width:900px){.wa{height:48px;min-width:48px;border-radius:24px}.wa svg{width:28px;height:28px;margin:0 10px}.wa span{display:none}}
+@media print{.wa{display:none}}
