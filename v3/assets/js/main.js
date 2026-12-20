@@ -101,6 +101,7 @@
     var open = menu.classList.toggle('open');
     burger.setAttribute('aria-expanded', String(open));
     document.body.style.overflow = open ? 'hidden' : '';
+    root.classList.toggle('menu-open', open);
   });
 
   /* 8. Header: stays on screen, turns into a frosted-glass bar once the page is scrolled */
